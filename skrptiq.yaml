@@ -1,0 +1,25 @@
+# --- Identity ---
+id: "3298edac-1eb2-4291-b3e0-aff668fd0cfb"
+name: "agent-session-briefing"
+display_name: "Generate Briefing"
+description: "Produces a slim BRIEFING.md for a repo agent session based on current state and review outcomes"
+version: "1.0.0"
+engine: ">=0.1.0"
+author:
+  name: "skrptiq"
+  url: "https://hub.skrptiq.ai"
+licence: "MIT"
+repository: "https://github.com/skrpts/hub-shared-agent-session-briefing"
+category: "shared"
+tags:
+  - "shared"
+  - "prompt"
+contents:
+  skills: 0
+  prompts: 1
+  workflows: 0
+  services: 0
+  sources: 0
+  documents: 0
+  assets: 0
+  total: 1
